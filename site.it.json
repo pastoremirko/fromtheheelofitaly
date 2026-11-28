@@ -1,0 +1,38 @@
+{
+  "tagline": "Dal tacco d'Italia alle nazioni",
+  "description": "Aggiornamenti dal ministero Pieno Vangelo e dalla famiglia Ronchi: la nostra chiesa a Modugno, Il Rifugio, la missione e l'apertura di nuove chiese in Puglia e oltre.",
+  "author": "Pastore Mirko Ronchi",
+  "church": "Chiesa Pieno Vangelo",
+  "areas": {
+    "family": {
+      "name": "Vita di famiglia",
+      "short": "Famiglia",
+      "intro": "Notizie personali dal pastore Mirko e dalla famiglia Ronchi. Qui trovi cosa Dio sta facendo nella nostra casa, come stiamo e come puoi pregare per noi."
+    },
+    "church": {
+      "name": "Vita di chiesa",
+      "short": "Chiesa",
+      "intro": "La Chiesa Pieno Vangelo di Modugno, vicino a Bari, è nata negli anni Settanta grazie al lavoro di missionari olandesi. Qui trovi notizie sulle attività e sulla visione che portiamo avanti per la nostra città e oltre."
+    },
+    "welcoming-immigrants": {
+      "name": "Accogliere gli immigrati nell'amore di Cristo",
+      "short": "Immigrati",
+      "intro": "Molte famiglie arrivano in Puglia da lontano, in cerca di una vita migliore. Desideriamo accoglierle con l'amore di Cristo, con amicizia e aiuto concreto. Qui trovi le storie delle persone che Dio porta alla nostra porta."
+    },
+    "plant-and-strengthen": {
+      "name": "Piantare e rafforzare",
+      "short": "Piantare e rafforzare",
+      "intro": "In molte città della Puglia non c'è ancora una chiesa viva. Apriamo nuove chiese e camminiamo accanto a quelle esistenti che hanno bisogno di sostegno per andare avanti. Qui trovi notizie da queste chiese e da chi le guida."
+    },
+    "missions": {
+      "name": "Fino all'estremità della terra",
+      "short": "Missione",
+      "intro": "Inviamo operai oltre i nostri confini e prepariamo giovani a partire. Qui trovi notizie sulla formazione, sulle partenze e storie da chi inviamo."
+    },
+    "il-rifugio": {
+      "name": "Centro Il Rifugio",
+      "short": "Il Rifugio",
+      "intro": "Immerso tra pinete e uliveti nella campagna di Ruvo di Puglia, Il Rifugio è un luogo di accoglienza e ristoro al servizio di chiese e ministeri. Attraverso campi, conferenze e ritiri, gli ospiti vengono rinnovati nel corpo e nello spirito, gli operai per la mietitura vengono formati e aiutati a crescere, e la Chiesa viene edificata. Qui trovi le notizie di ciò che Dio sta facendo lì."
+    }
+  }
+}
