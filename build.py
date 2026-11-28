@@ -18,7 +18,7 @@ import markdown
 ROOT = Path(__file__).parent
 OUT = ROOT / "public"
 BASE_SITE = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
-LANGS = ["en", "nl"]
+LANGS = ["en", "it", "nl"]
 UI = json.loads((ROOT / "i18n.json").read_text(encoding="utf-8"))
 # Set per language by set_lang()
 LANG, PFX, SITE, AREAS, T = "en", "", BASE_SITE, {}, UI["en"]
@@ -58,6 +58,7 @@ def tr(path):
 
 FLAGS = {
     "en": '<svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="fl-t"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#fl-t)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg>',
+    "it": '<svg viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#009246" d="M0 0h1v2H0z"/><path fill="#fff" d="M1 0h1v2H1z"/><path fill="#CE2B37" d="M2 0h1v2H2z"/></svg>',
     "nl": '<svg viewBox="0 0 9 6" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#21468B" d="M0 0h9v6H0z"/><path fill="#fff" d="M0 0h9v4H0z"/><path fill="#AE1C28" d="M0 0h9v2H0z"/></svg>',
 }
 
@@ -572,6 +573,7 @@ def page_subscribe(meta):
     <fieldset class="signup-lang">
       <legend>{T['newsletter_language']}</legend>
       <label><input type="radio" name="LINGUA" value="EN"{' checked' if LANG == 'en' else ''}> English</label>
+      <label><input type="radio" name="LINGUA" value="IT"{' checked' if LANG == 'it' else ''}> Italiano</label>
       <label><input type="radio" name="LINGUA" value="NL"{' checked' if LANG == 'nl' else ''}> Nederlands</label>
     </fieldset>
   </form>
