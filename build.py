@@ -18,7 +18,7 @@ import markdown
 ROOT = Path(__file__).parent
 OUT = ROOT / "public"
 BASE_SITE = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
-LANGS = ["en", "it", "nl"]
+LANGS = ["en", "nl", "it"]
 UI = json.loads((ROOT / "i18n.json").read_text(encoding="utf-8"))
 # Set per language by set_lang()
 LANG, PFX, SITE, AREAS, T = "en", "", BASE_SITE, {}, UI["en"]
