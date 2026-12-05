@@ -5,7 +5,6 @@ area: il-rifugio
 cover: /images/2026-12-rifugio-olive-harvest.jpg
 cover_alt: Volunteers harvesting olives onto yellow nets under the trees at Il Rifugio Center
 excerpt: On a bright December morning, friends and volunteers gathered at Il Rifugio to bring in the olive harvest together. Watch the short video.
-video: /video/2026-12-rifugio-olive-harvest.mp4
 ---
 
 Dear friends,
@@ -19,6 +18,8 @@ We spread the big nets under the trees, shook the branches with long poles and g
 Days like this are part of what makes Il Rifugio what it is. The same people who serve at camps, retreats and conferences also care for the land and the trees around the center. Working side by side, we laugh, we talk, and we grow closer as a family.
 
 Take a minute to watch the short video below and spend the morning with us.
+
+/video/2026-12-rifugio-olive-harvest.mp4
 
 ## How you can pray
 

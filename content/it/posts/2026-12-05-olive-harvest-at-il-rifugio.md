@@ -5,7 +5,6 @@ area: il-rifugio
 cover: /images/2026-12-rifugio-olive-harvest.jpg
 cover_alt: Volontari che raccolgono le olive sulle reti gialle sotto gli alberi del Centro Il Rifugio
 excerpt: In una luminosa mattina di dicembre, amici e volontari si sono ritrovati al Rifugio per raccogliere insieme le olive. Guarda il breve video.
-video: /video/2026-12-rifugio-olive-harvest.mp4
 ---
 
 Cari amici,
@@ -19,6 +18,8 @@ Abbiamo steso le grandi reti sotto gli alberi, scosso i rami con le aste lunghe 
 Giornate come questa fanno parte di ciò che rende Il Rifugio quello che è. Le stesse persone che servono durante campi, ritiri e convegni si prendono cura anche della terra e degli alberi intorno al centro. Lavorando fianco a fianco ridiamo, parliamo e diventiamo sempre più una famiglia.
 
 Prendetevi un minuto per guardare il breve video qui sotto e passare la mattina con noi.
+
+/video/2026-12-rifugio-olive-harvest.mp4
 
 ## Come puoi pregare
 

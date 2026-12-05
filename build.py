@@ -129,6 +129,13 @@ def render_body(body):
         emb = video_embed(m.group(1))
         return f"\n{emb}\n" if emb else m.group(0)
     body = re.sub(r"^\s*(https?://(?:www\.)?(?:youtube\.com|youtu\.be|vimeo\.com)\S*)\s*$", repl, body, flags=re.M)
+    # A line containing only a video file of the site (e.g. /video/clip.mp4) becomes a player;
+    # an image with the same name next to it (/video/clip.jpg) is used as its poster.
+    def local(m):
+        url = m.group(1)
+        poster = re.sub(r"\.\w+$", ".jpg", url)
+        return f"\n{video_embed(url, poster if (ROOT / 'static' / poster.lstrip('/')).exists() else '')}\n"
+    body = re.sub(r"^\s*(/\S+\.(?:mp4|webm))\s*$", local, body, flags=re.M | re.I)
     return markdown.markdown(body, extensions=["extra", "smarty"])
 
 

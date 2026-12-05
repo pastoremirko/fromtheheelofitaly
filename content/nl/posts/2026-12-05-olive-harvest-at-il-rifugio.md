@@ -5,7 +5,6 @@ area: il-rifugio
 cover: /images/2026-12-rifugio-olive-harvest.jpg
 cover_alt: Vrijwilligers oogsten olijven op gele netten onder de bomen van centrum Il Rifugio
 excerpt: Op een zonnige decemberochtend kwamen vrienden en vrijwilligers samen bij Il Rifugio om samen de olijven te oogsten. Bekijk de korte video.
-video: /video/2026-12-rifugio-olive-harvest.mp4
 ---
 
 Lieve vrienden,
@@ -19,6 +18,8 @@ We legden de grote netten onder de bomen, schudden de takken met lange stokken e
 Dagen als deze horen bij wat Il Rifugio is. Dezelfde mensen die dienen tijdens kampen, retraites en conferenties zorgen ook voor het land en de bomen rond het centrum. Zij aan zij lachen we, praten we en groeien we dichter naar elkaar toe als familie.
 
 Neem even een minuut om de korte video hieronder te bekijken en de ochtend met ons door te brengen.
+
+/video/2026-12-rifugio-olive-harvest.mp4
 
 ## Gebedspunten
 
