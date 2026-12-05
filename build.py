@@ -104,7 +104,12 @@ def youtube_id(url):
     return m.group(1) if m else None
 
 
-def video_embed(url):
+def video_embed(url, poster=""):
+    # A video file hosted on the site itself (e.g. /video/clip.mp4) plays in the page.
+    if re.match(r"^/\S+\.(mp4|webm)$", url or "", re.I):
+        p = f' poster="{poster}"' if poster else ""
+        return (f'<div class="video"><video controls playsinline preload="metadata"{p}>'
+                f'<source src="{url}" type="video/{url.rsplit(".", 1)[1].lower()}"></video></div>')
     vid = youtube_id(url)
     if vid:
         src = f"https://www.youtube-nocookie.com/embed/{vid}"
@@ -138,7 +143,7 @@ def load_posts():
         area = AREAS.get(meta.get("area", ""), GENERAL)
         html_body = render_body(body)
         if meta.get("video"):
-            html_body += video_embed(meta["video"])
+            html_body += video_embed(meta["video"], meta.get("cover", ""))
         excerpt = meta.get("excerpt") or re.sub(r"<[^>]+>", "", html_body)[:200].rsplit(" ", 1)[0] + "…"
         posts.append({
             "title": meta.get("title", slug), "slug": slug, "date": d, "area": area,
