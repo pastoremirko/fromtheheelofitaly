@@ -104,7 +104,12 @@ def youtube_id(url):
     return m.group(1) if m else None
 
 
-def video_embed(url):
+def video_embed(url, poster=""):
+    # A video file hosted on the site itself (e.g. /video/clip.mp4) plays in the page.
+    if re.match(r"^/\S+\.(mp4|webm)$", url or "", re.I):
+        p = f' poster="{poster}"' if poster else ""
+        return (f'<div class="video"><video controls playsinline preload="metadata"{p}>'
+                f'<source src="{url}" type="video/{url.rsplit(".", 1)[1].lower()}"></video></div>')
     vid = youtube_id(url)
     if vid:
         src = f"https://www.youtube-nocookie.com/embed/{vid}"
@@ -124,6 +129,13 @@ def render_body(body):
         emb = video_embed(m.group(1))
         return f"\n{emb}\n" if emb else m.group(0)
     body = re.sub(r"^\s*(https?://(?:www\.)?(?:youtube\.com|youtu\.be|vimeo\.com)\S*)\s*$", repl, body, flags=re.M)
+    # A line containing only a video file of the site (e.g. /video/clip.mp4) becomes a player;
+    # an image with the same name next to it (/video/clip.jpg) is used as its poster.
+    def local(m):
+        url = m.group(1)
+        poster = re.sub(r"\.\w+$", ".jpg", url)
+        return f"\n{video_embed(url, poster if (ROOT / 'static' / poster.lstrip('/')).exists() else '')}\n"
+    body = re.sub(r"^\s*(/\S+\.(?:mp4|webm))\s*$", local, body, flags=re.M | re.I)
     return markdown.markdown(body, extensions=["extra", "smarty"])
 
 
@@ -138,7 +150,7 @@ def load_posts():
         area = AREAS.get(meta.get("area", ""), GENERAL)
         html_body = render_body(body)
         if meta.get("video"):
-            html_body += video_embed(meta["video"])
+            html_body += video_embed(meta["video"], meta.get("cover", ""))
         excerpt = meta.get("excerpt") or re.sub(r"<[^>]+>", "", html_body)[:200].rsplit(" ", 1)[0] + "…"
         posts.append({
             "title": meta.get("title", slug), "slug": slug, "date": d, "area": area,
