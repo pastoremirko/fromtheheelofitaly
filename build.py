@@ -369,12 +369,13 @@ def window_bg(a):
     return f'<div class="bg ph" {style_c(a)}>{ICONS[a["icon"]]}</div>'
 
 
-def area_window(a, n):
+def area_window(a, n, new=False):
     label = n_updates(n)
+    badge = f'<span class="new-badge">{T["new"]}</span>' if new else ""
     if a.get("image"):
-        img = f'<div class="media"><img src="{esc(a["image"])}" alt="" loading="lazy"></div>'
+        img = f'<div class="media">{badge}<img src="{esc(a["image"])}" alt="" loading="lazy"></div>'
     else:
-        img = f'<div class="media ph" {style_c(a)}>{ICONS[a["icon"]]}</div>'
+        img = f'<div class="media ph" {style_c(a)}>{badge}{ICONS[a["icon"]]}</div>'
     return f"""<a class="area-card" href="{u('/' + a['slug'] + '/')}" {style_c(a)}>
   {img}
   <div class="body">
@@ -407,7 +408,8 @@ def chips(active=""):
 
 def page_home(posts):
     counts = {a["slug"]: sum(1 for p in posts if p["area"]["slug"] == a["slug"]) for a in SITE["areas"]}
-    windows = "".join(area_window(a, counts[a["slug"]]) for a in SITE["areas"])
+    newest = posts[0]["area"]["slug"] if posts else ""  # the area of the latest update gets a "New" badge
+    windows = "".join(area_window(a, counts[a["slug"]], a["slug"] == newest) for a in SITE["areas"])
     windows += f"""<a class="area-card cta" href="{u('/support/')}">
   <div class="body">
     <span class="tag">{T['partner']}</span>
