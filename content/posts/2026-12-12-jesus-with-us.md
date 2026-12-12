@@ -3,7 +3,7 @@ title: Jesus With Us
 date: 2026-12-12
 area: church
 cover: /images/2026-12-jesus-with-us-poster.jpg
-gallery: /images/2026-12-church-worship-6.jpg, /images/2026-12-church-worship-8.jpg, /images/2026-12-church-worship-4.jpg, /images/2026-12-church-worship-2.jpg
+gallery: /images/2026-12-church-new-2.jpg, /images/2026-12-church-worship-6.jpg, /images/2026-12-church-new-1.jpg, /images/2026-12-church-worship-8.jpg, /images/2026-12-church-new-3.jpg
 cover_fit: true
 cover_alt: "Jesus With Us" poster: Sundays December 20, December 27 and January 3 at 6 PM
 excerpt: Three Sundays, one great truth: Jesus is with us. Please pray with us for December 20, December 27 and January 3, and for many new people to come and meet the love of God.
