@@ -176,7 +176,7 @@ def n_updates(n):
 
 
 def nav(active=""):
-    links = [(u("/about/"), T["about"], "about")] + [(u(f"/{a['slug']}/"), a["short"], a["slug"]) for a in SITE["areas"]]
+    links = [(u("/"), T["home"], "home"), (u("/about/"), T["about"], "about")] + [(u(f"/{a['slug']}/"), a["short"], a["slug"]) for a in SITE["areas"]]
     items = "".join(
         f'<a href="{u}"{" class=active" if k == active else ""}>{esc(t)}</a>' for u, t, k in links)
     items += f'<a class="btn-sub" href="{u("/support/")}">{T["support"]}</a>'
