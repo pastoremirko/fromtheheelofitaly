@@ -157,7 +157,9 @@ def load_posts():
             "cover": meta.get("cover", ""), "cover_alt": meta.get("cover_alt", meta.get("title", "")),
             "cover_fit": meta.get("cover_fit", "").lower() in ("true", "yes"),
             "gallery": [g.strip() for g in meta.get("gallery", "").split(",") if g.strip()],
-            "excerpt": excerpt, "html": html_body, "url": u(f"/updates/{slug}/"), "path": f"/updates/{slug}/",
+            "excerpt": excerpt, "html": html_body, "url": u(f"/updates/{slug}/"),
+            # On the site an update opens inside its area, already open; /updates/<slug>/ stays for sharing.
+            "link": u(f"/{area['slug']}/#{slug}") if area.get("slug") else u(f"/updates/{slug}/"), "path": f"/updates/{slug}/",
         })
     posts.sort(key=lambda x: x["date"], reverse=True)
     return posts
@@ -301,7 +303,7 @@ def tag_html(a):
 
 
 def card(p):
-    return f"""<a class="card" href="{p['url']}">
+    return f"""<a class="card" href="{p['link']}">
   {media(p)}
   <div class="body">
     {tag_html(p['area'])}
@@ -313,7 +315,7 @@ def card(p):
 
 
 def featured(p):
-    return f"""<a class="featured" href="{p['url']}">
+    return f"""<a class="featured" href="{p['link']}">
   {media(p)}
   <div class="body">
     {tag_html(p['area'])}
@@ -433,7 +435,6 @@ def page_home(posts):
 <section><div class="wrap">
   <div class="section-head">
     <h2 class="display">{T['latest_updates']}</h2>
-    <a class="link" href="{u('/updates/')}">{T['all_updates']}</a>
   </div>
   {latest}
 </div></section>
@@ -451,7 +452,6 @@ def page_updates(posts):
     content = f"""<header class="page-head"><div class="wrap">
   <p class="eyebrow">{T['news_stories']}</p>
   <h1 class="display">{T['all_updates_h1']}</h1>
-  {chips("")}
 </div></header>
 <section><div class="wrap">{cards_grid(posts)}</div></section>
 {subscribe_band()}"""
@@ -539,7 +539,7 @@ def page_post(p, posts):
   {cards_grid(more)}
 </div></section>"""
     back = (f'<a href="{u("/" + a["slug"] + "/")}">{T["back_area"].format(esc(a["name"]))}</a>' if a["slug"]
-            else f'<a href="{u("/updates/")}">{T["back_all"]}</a>')
+            else f'<a href="{u("/")}">{T["back_all"]}</a>')
     cover = f'<div class="article-cover">{media(p)}</div>' if p["cover"] else ""
     content = f"""<article>
   <header class="article-head"><div class="narrow">
@@ -649,7 +649,7 @@ def main():
 def build_lang():
     posts = load_posts()
     write("index.html", page_home(posts))
-    write("updates/index.html", page_updates(posts))
+    # No "All updates" page: updates are found in their areas (old /updates/ redirects home, see static/_redirects).
     for a in SITE["areas"]:
         write(f"{a['slug']}/index.html", page_area(a, posts))
     for p in posts:
