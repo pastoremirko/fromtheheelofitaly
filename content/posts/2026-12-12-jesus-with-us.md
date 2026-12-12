@@ -11,15 +11,15 @@ Dear friends,
 
 "They shall call his name Immanuel," which means, "God with us" (Matthew 1:23). This is the heart of Christmas, and it is the theme of the next three Sundays at Pieno Vangelo (Full Gospel) Church in Modugno: **Jesus With Us**.
 
-## December 20: Jesus came
+## December 20: Jesus, God with us
 
-Italy still calls itself a Christian nation, yet for many people the birth of Jesus is no longer at the center of Christmas. On December 20 we will celebrate what Christmas really is: God came near to us in Jesus, to bring salvation to everyone who believes. It is a great opportunity to share the Gospel, and we want to invite many friends, neighbors and families.
+Italy still calls itself a Christian nation, but many people do not value the birth of Jesus, do not know the real reasons for it and, above all, have not experienced the new life Jesus offers. On December 20 we have the opportunity to celebrate the true meaning of Christmas: God came near to us in Jesus, to bring salvation to everyone who believes. It is a great opportunity to share the Gospel, and we want to invite many friends, neighbors and families.
 
-## December 27: Jesus was with us
+## December 27: Jesus with us in 2026
 
 On the last Sunday of the year we will look back and give thanks. We will hear testimonies from people who, during 2026, experienced miracles and saw the hand of God in their lives in a special way. These stories are living proof that Jesus has been with us.
 
-## January 3: Jesus will be with us
+## January 3: Jesus with us in 2027
 
 We will begin 2027 by dedicating the new year to the Lord. We go forward with confidence, because Jesus promised: "I am with you always, to the end of the age" (Matthew 28:20). He will be faithful to his Church, to our families and to every believer.
 
