@@ -2,8 +2,10 @@
 title: Gesù con noi
 date: 2026-12-12
 area: church
-cover: /images/area-church.jpg
-cover_alt: La chiesa Pieno Vangelo a Modugno
+cover: /images/2026-12-jesus-with-us-poster.jpg
+gallery: /images/2026-12-church-worship-5.jpg, /images/2026-12-church-worship-2.jpg, /images/2026-12-church-worship-6.jpg, /images/2026-12-church-worship-7.jpg, /images/2026-12-church-worship-8.jpg, /images/2026-12-church-worship-9.jpg
+cover_fit: true
+cover_alt: Locandina "Gesù con noi": domenica 20 dicembre, 27 dicembre e 3 gennaio alle 18:00
 excerpt: Tre domeniche, una grande verità: Gesù è con noi. Pregate con noi per il 20 dicembre, il 27 dicembre e il 3 gennaio, perché molte persone nuove vengano e incontrino l'amore di Dio.
 ---
 
