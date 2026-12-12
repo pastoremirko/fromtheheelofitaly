@@ -1,9 +1,10 @@
 ---
 title: Jezus met ons
-date: 2026-12-12
+date: 2026-12-16
+draft: true
 area: church
 cover: /images/2026-12-jesus-with-us-poster.jpg
-gallery: /images/2026-12-church-new-2.jpg, /images/2026-12-church-worship-6.jpg, /images/2026-12-church-new-1.jpg, /images/2026-12-church-worship-8.jpg, /images/2026-12-church-new-3.jpg
+gallery: /images/2026-12-church-new-2.jpg, /images/2026-12-church-worship-8.jpg, /images/2026-12-church-new-3.jpg
 cover_fit: true
 cover_alt: Poster "Gesù con noi": zondag 20 december, 27 december en 3 januari om 18.00 uur
 excerpt: Drie zondagen, één grote waarheid: Jezus is met ons. Bid met ons voor 20 december, 27 december en 3 januari, dat veel nieuwe mensen komen en de liefde van God ontmoeten.
