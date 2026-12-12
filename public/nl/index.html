@@ -59,7 +59,7 @@
     <h2 class="display">Nieuws per onderwerp</h2>
   </div>
   <div class="areas"><a class="area-card" href="/nl/family/" style="--c:#e74759">
-  <div class="media"><img src="/images/area-family.jpg" alt="" loading="lazy"></div>
+  <div class="media"><span class="new-badge" data-post="a-new-season-at-home">Nieuw</span><img src="/images/area-family.jpg" alt="" loading="lazy"></div>
   <div class="body">
     <span class="tag">1 bericht</span>
     <h3>Ons gezin</h3>
@@ -67,7 +67,7 @@
     <span class="go">Lees de berichten</span>
   </div>
 </a><a class="area-card" href="/nl/church/" style="--c:#b0181b">
-  <div class="media"><img src="/images/area-church.jpg" alt="" loading="lazy"></div>
+  <div class="media"><span class="new-badge" data-post="a-season-of-growing-leaders">Nieuw</span><img src="/images/area-church.jpg" alt="" loading="lazy"></div>
   <div class="body">
     <span class="tag">1 bericht</span>
     <h3>Gemeenteleven</h3>
@@ -75,7 +75,7 @@
     <span class="go">Lees de berichten</span>
   </div>
 </a><a class="area-card" href="/nl/welcoming-immigrants/" style="--c:#7a4f8f">
-  <div class="media"><img src="/images/area-nations.jpg" alt="" loading="lazy"></div>
+  <div class="media"><span class="new-badge" data-post="after-school-is-back">Nieuw</span><img src="/images/area-nations.jpg" alt="" loading="lazy"></div>
   <div class="body">
     <span class="tag">1 bericht</span>
     <h3>Nieuwkomers welkom bij Jezus</h3>
@@ -83,7 +83,7 @@
     <span class="go">Lees de berichten</span>
   </div>
 </a><a class="area-card" href="/nl/plant-and-strengthen/" style="--c:#8a9a3b">
-  <div class="media"><img src="/images/area-planting.jpg" alt="" loading="lazy"></div>
+  <div class="media"><span class="new-badge" data-post="one-church-many-towns">Nieuw</span><img src="/images/area-planting.jpg" alt="" loading="lazy"></div>
   <div class="body">
     <span class="tag">3 berichten</span>
     <h3>Kerken stichten en versterken</h3>
@@ -91,7 +91,7 @@
     <span class="go">Lees de berichten</span>
   </div>
 </a><a class="area-card" href="/nl/missions/" style="--c:#2f7d8a">
-  <div class="media"><img src="/images/area-missions.jpg" alt="" loading="lazy"></div>
+  <div class="media"><span class="new-badge" data-post="four-new-workers">Nieuw</span><img src="/images/area-missions.jpg" alt="" loading="lazy"></div>
   <div class="body">
     <span class="tag">1 bericht</span>
     <h3>Tot aan de uiteinden van de aarde</h3>
@@ -99,7 +99,7 @@
     <span class="go">Lees de berichten</span>
   </div>
 </a><a class="area-card" href="/nl/il-rifugio/" style="--c:#e26900">
-  <div class="media"><span class="new-badge">Nieuw</span><img src="/images/area-rifugio.jpg" alt="" loading="lazy"></div>
+  <div class="media"><span class="new-badge" data-post="olive-harvest-at-il-rifugio">Nieuw</span><img src="/images/area-rifugio.jpg" alt="" loading="lazy"></div>
   <div class="body">
     <span class="tag">2 berichten</span>
     <h3>Centrum Il Rifugio</h3>
@@ -125,6 +125,12 @@
     <a class="btn btn-light" href="/nl/support/">Steun het werk</a>
   </div>
 </div></div></section>
+<script>{
+  // Hide the "New" badge of every area whose latest update this browser has already opened.
+  document.querySelectorAll('.new-badge[data-post]').forEach(b => {
+    try { if (localStorage.getItem('read:' + b.dataset.post)) b.remove(); } catch (e) {}
+  });
+}</script>
 </main>
 <footer class="site-footer">
   <div class="wrap">

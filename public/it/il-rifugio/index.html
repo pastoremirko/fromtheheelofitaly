@@ -100,8 +100,10 @@
   const open = () => { const el = location.hash && document.getElementById(location.hash.slice(1));
     const d = el && el.querySelector('details.ap-more'); if (d) { d.open = true; el.scrollIntoView(); } };
   open(); addEventListener('hashchange', open);
-  document.querySelectorAll('details.ap-more').forEach(d => d.addEventListener('toggle', () =>
-    d.closest('.area-post').classList.toggle('is-open', d.open)));
+  document.querySelectorAll('details.ap-more').forEach(d => d.addEventListener('toggle', () => {
+    const post = d.closest('.area-post'); post.classList.toggle('is-open', d.open);
+    if (d.open) { try { localStorage.setItem('read:' + post.id, '1'); } catch (e) {} }
+  }));
 }</script>
 <section class="subscribe" id="subscribe"><div class="wrap"><div class="box">
   <div>

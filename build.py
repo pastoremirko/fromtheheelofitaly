@@ -369,9 +369,10 @@ def window_bg(a):
     return f'<div class="bg ph" {style_c(a)}>{ICONS[a["icon"]]}</div>'
 
 
-def area_window(a, n, new=False):
+def area_window(a, n, latest=""):
     label = n_updates(n)
-    badge = f'<span class="new-badge">{T["new"]}</span>' if new else ""
+    # "New" badge for each area whose latest update this visitor has not opened yet (see READ_SCRIPT)
+    badge = f'<span class="new-badge" data-post="{esc(latest)}">{T["new"]}</span>' if latest else ""
     if a.get("image"):
         img = f'<div class="media">{badge}<img src="{esc(a["image"])}" alt="" loading="lazy"></div>'
     else:
@@ -408,8 +409,10 @@ def chips(active=""):
 
 def page_home(posts):
     counts = {a["slug"]: sum(1 for p in posts if p["area"]["slug"] == a["slug"]) for a in SITE["areas"]}
-    newest = posts[0]["area"]["slug"] if posts else ""  # the area of the latest update gets a "New" badge
-    windows = "".join(area_window(a, counts[a["slug"]], a["slug"] == newest) for a in SITE["areas"])
+    latest = {}
+    for p in posts:  # posts are newest first
+        latest.setdefault(p["area"]["slug"], p["slug"])
+    windows = "".join(area_window(a, counts[a["slug"]], latest.get(a["slug"], "")) for a in SITE["areas"])
     windows += f"""<a class="area-card cta" href="{u('/support/')}">
   <div class="body">
     <span class="tag">{T['partner']}</span>
@@ -446,7 +449,8 @@ def page_home(posts):
   </div>
   <div class="areas">{windows}</div>
 </div></section>
-{subscribe_band()}"""
+{subscribe_band()}
+{READ_SCRIPT}"""
     return layout(SITE["title"], content, active="home")
 
 
@@ -506,8 +510,10 @@ def area_articles(mine):
   const open = () => { const el = location.hash && document.getElementById(location.hash.slice(1));
     const d = el && el.querySelector('details.ap-more'); if (d) { d.open = true; el.scrollIntoView(); } };
   open(); addEventListener('hashchange', open);
-  document.querySelectorAll('details.ap-more').forEach(d => d.addEventListener('toggle', () =>
-    d.closest('.area-post').classList.toggle('is-open', d.open)));
+  document.querySelectorAll('details.ap-more').forEach(d => d.addEventListener('toggle', () => {
+    const post = d.closest('.area-post'); post.classList.toggle('is-open', d.open);
+    if (d.open) { try { localStorage.setItem('read:' + post.id, '1'); } catch (e) {} }
+  }));
 }</script>"""
     return '<section class="area-posts"><div class="wrap">' + "\n".join(out) + "</div></section>" + script
 
@@ -526,6 +532,14 @@ def area_about(a):
     {render_body(body)}
   </div>
 </div></div></section>"""
+
+
+READ_SCRIPT = """<script>{
+  // Hide the "New" badge of every area whose latest update this browser has already opened.
+  document.querySelectorAll('.new-badge[data-post]').forEach(b => {
+    try { if (localStorage.getItem('read:' + b.dataset.post)) b.remove(); } catch (e) {}
+  });
+}</script>"""
 
 
 def page_post(p, posts):
@@ -555,7 +569,8 @@ def page_post(p, posts):
   </div></div>
 </article>
 {more_html}
-{subscribe_band()}"""
+{subscribe_band()}
+<script>try {{ localStorage.setItem('read:{esc(p["slug"])}', '1'); }} catch (e) {{}}</script>"""
     return layout(p["title"], content, description=p["excerpt"], active=a["slug"],
                   image=p["cover"] or None, path=p["path"])
 
