@@ -17,7 +17,7 @@ Il Centro Il Rifugio, nella campagna di Ruvo di Puglia, si trova proprio in mezz
 
 Quest'anno abbiamo già vissuto due sabati nell'uliveto, con due diverse squadre di volontari. Ci aspetta ancora un sabato mattina, per finire di raccogliere tutte le olive del centro.
 
-È un lavoro semplice e faticoso. Stendiamo le grandi reti sotto gli alberi, scuotiamo i rami, raccogliamo ogni oliva che cade e riempiamo le cassette. Poi portiamo subito le olive al frantoio, dove vengono lavate, molite e trasformate in olio. Ogni volta ne è uscito un olio di ottima qualità.
+È un lavoro che segue ogni volta lo stesso ritmo, ed è bello, perché ci tiene a contatto con la natura e con la creazione di Dio. In tutti e due i sabati abbiamo avuto il sole, e la gioia di stare insieme. Stendiamo le grandi reti sotto gli alberi, scuotiamo i rami, raccogliamo ogni oliva che cade e riempiamo le cassette. Poi portiamo subito le olive al frantoio, dove vengono lavate, molite e trasformate in olio. Ogni volta ne è uscito un olio di ottima qualità.
 
 ## Più di una raccolta
 
@@ -33,7 +33,6 @@ Abbiamo preparato un breve video, perché possiate vivere questa esperienza con 
 
 - Ringraziate con noi per la raccolta di quest'anno e per ogni volontario che è venuto ad aiutare.
 - Pregate per il bel tempo e per le forze per l'ultimo sabato nell'uliveto.
-- Pregate perché Il Rifugio continui a essere un luogo di accoglienza, di ristoro e di comunione per molti.
 
 Grazie perché camminate con noi.
 

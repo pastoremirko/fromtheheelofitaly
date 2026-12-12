@@ -17,7 +17,7 @@ Centrum Il Rifugio, op het platteland van Ruvo di Puglia, ligt midden tussen dez
 
 Dit jaar hebben we al twee zaterdagen in de olijfgaard doorgebracht, met twee verschillende teams vrijwilligers. Er staat nog één zaterdagochtend voor ons klaar om alle olijven van het centrum te plukken.
 
-Het werk is eenvoudig en vermoeiend. We leggen de grote netten onder de bomen, schudden de takken, rapen elke olijf die valt en vullen de kratten. Daarna brengen we de olijven meteen naar de oliemolen, waar ze gewassen, geperst en tot olie gemaakt worden. Elke keer was het resultaat een olijfolie van uitstekende kwaliteit.
+Het werk volgt elke keer hetzelfde ritme, en het is mooi, omdat het ons dicht bij de natuur en bij Gods schepping brengt. Op beide zaterdagen hadden we zon, en de vreugde om samen te zijn. We leggen de grote netten onder de bomen, schudden de takken, rapen elke olijf die valt en vullen de kratten. Daarna brengen we de olijven meteen naar de oliemolen, waar ze gewassen, geperst en tot olie gemaakt worden. Elke keer was het resultaat een olijfolie van uitstekende kwaliteit.
 
 ## Meer dan een oogst
 
@@ -33,7 +33,6 @@ We hebben een korte video gemaakt, zodat jullie dit samen met ons kunnen beleven
 
 - Dank met ons voor de oogst van dit jaar en voor elke vrijwilliger die kwam helpen.
 - Bid voor goed weer en kracht voor onze laatste zaterdag in de olijfgaard.
-- Bid dat Il Rifugio een plek van gastvrijheid, verkwikking en gemeenschap mag blijven voor velen.
 
 Dank jullie wel dat jullie met ons meeleven.
 

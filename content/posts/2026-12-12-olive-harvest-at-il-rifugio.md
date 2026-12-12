@@ -17,7 +17,7 @@ Il Rifugio Center, in the countryside of Ruvo di Puglia, sits among these olive 
 
 This year we have already spent two Saturdays in the grove, with two different teams of volunteers. One more Saturday morning is still ahead of us, to finish picking all the olives of the center.
 
-The work is simple and tiring. We spread the big nets under the trees, shake the branches, gather every olive that falls, and fill the crates. Then we take the olives straight to the mill, where they are washed, pressed and turned into oil. Each time, the result has been an olive oil of excellent quality.
+The work follows the same steady rhythm every time, and it is beautiful, because it keeps us close to the land and to God's creation. On both Saturdays we had sunshine, and the joy of being together. We spread the big nets under the trees, shake the branches, gather every olive that falls, and fill the crates. Then we take the olives straight to the mill, where they are washed, pressed and turned into oil. Each time, the result has been an olive oil of excellent quality.
 
 ## More than a harvest
 
@@ -33,7 +33,6 @@ We made a short video so that you can live this experience with us, from the gro
 
 - Give thanks with us for this year's harvest and for every volunteer who has come to help.
 - Pray for good weather and strength for our last Saturday in the grove.
-- Pray that Il Rifugio will keep being a place of welcome, refreshment and fellowship for many.
 
 Thank you for walking with us.
 
