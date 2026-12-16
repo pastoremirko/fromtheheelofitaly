@@ -1,7 +1,6 @@
 ---
 title: Gesù con noi
 date: 2026-12-16
-draft: true
 area: church
 cover: /images/2026-12-jesus-with-us-poster.jpg
 gallery: /images/2026-12-church-new-2.jpg, /images/2026-12-church-worship-8.jpg, /images/2026-12-church-new-3.jpg
