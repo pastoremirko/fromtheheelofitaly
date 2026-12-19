@@ -4,7 +4,7 @@ date: 2026-12-12
 area: il-rifugio
 cover: /images/2026-12-rifugio-olive-harvest.jpg
 cover_alt: Volunteers harvesting olives onto yellow nets under the trees at Il Rifugio Center
-gallery: /images/2026-12-rifugio-olive-group-1.jpg, /images/2026-12-rifugio-olive-group-2.jpg
+gallery: /images/2026-12-rifugio-olive-group-2.jpg, /images/2026-12-rifugio-olive-group-1.jpg
 excerpt: Two Saturdays, two teams of volunteers and a lot of olives. Every year the harvest at Il Rifugio becomes a time of fellowship, and this year we want you to share it with us.
 ---
 
