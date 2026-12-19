@@ -437,12 +437,12 @@ def page_home(posts):
     </div>
   </div>
 </div></div>
-<section><div class="wrap">
+<section class="latest-band"><div class="wrap"><div class="band">
   <div class="section-head">
     <h2 class="display">{T['latest_updates']}</h2>
   </div>
   {latest}
-</div></section>
+</div></div></section>
 <section><div class="wrap">
   <div class="section-head">
     <h2 class="display">{T['updates_by_area']}</h2>
