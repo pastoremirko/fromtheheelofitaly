@@ -4,6 +4,7 @@ date: 2026-12-12
 area: il-rifugio
 cover: /images/2026-12-rifugio-olive-harvest.jpg
 cover_alt: Volontari che raccolgono le olive sulle reti gialle sotto gli alberi del Centro Il Rifugio
+gallery: /images/2026-12-rifugio-olive-group-1.jpg, /images/2026-12-rifugio-olive-group-2.jpg
 excerpt: Due sabati, due squadre di volontari e tante olive. Ogni anno la raccolta al Rifugio diventa un momento di comunione fraterna, e quest'anno vogliamo viverlo insieme a voi.
 ---
 

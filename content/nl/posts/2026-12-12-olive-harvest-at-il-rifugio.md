@@ -4,6 +4,7 @@ date: 2026-12-12
 area: il-rifugio
 cover: /images/2026-12-rifugio-olive-harvest.jpg
 cover_alt: Vrijwilligers oogsten olijven op gele netten onder de bomen van centrum Il Rifugio
+gallery: /images/2026-12-rifugio-olive-group-1.jpg, /images/2026-12-rifugio-olive-group-2.jpg
 excerpt: Twee zaterdagen, twee teams vrijwilligers en heel veel olijven. Elk jaar wordt de oogst bij Il Rifugio een tijd van gemeenschap, en dit jaar willen we die met jullie delen.
 ---
 
