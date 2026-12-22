@@ -4,7 +4,7 @@ date: 2026-10-07
 area: missions
 cover: /images/2026-11-missions-embrace.jpg
 cover_alt: A young man with his arm around an older man in a prayer cap, under palm trees
-excerpt: Four believers from our church are heading to the unreached nations, one of them this very month. Here is their story, and why Italians are well placed to go.
+excerpt: Four believers from our church are heading to the unreached nations, the first of them in November. Here is their story, and why Italians are well placed to go.
 ---
 
 Dear friends,
@@ -13,7 +13,7 @@ For years we have prayed that our church would send not only prayers and gifts t
 
 ## Four new workers
 
-Over the last two years, four believers from Pieno Vangelo (Full Gospel) Church in Modugno have heard God's call to serve among unreached peoples. A young woman left for her field beyond our borders this very month. A young man will follow at the beginning of January, and a married couple, a little further along in life, will leave in early 2027.
+Over the last two years, four believers from Pieno Vangelo (Full Gospel) Church in Modugno have heard God's call to serve among unreached peoples. A young woman leaves for her field beyond our borders in November. A young man will follow at the beginning of January, and a married couple, a little further along in life, will leave in early 2027.
 
 We have watched them grow in faith, test their calling and prepare with patience. It is a privilege to see believers from our own church mature and step out like this, and we are glad to stand behind their decision.
 
@@ -31,7 +31,7 @@ If your heart is for the unreached nations to hear the Gospel, please consider s
 
 ## How you can pray
 
-- For the young woman already on the field: for strength, joy and good friendships as she adjusts to the many changes she is going through.
+- For the young woman leaving in November: for strength, joy and good friendships as she adjusts to the many changes on the field.
 - For the young man and the couple as they finish preparing and say their goodbyes.
 - For all four workers to receive the full financial support they need.
 - For more Italians to hear and answer God's call to the nations.

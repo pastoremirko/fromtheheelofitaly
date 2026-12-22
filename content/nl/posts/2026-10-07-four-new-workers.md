@@ -4,7 +4,7 @@ date: 2026-10-07
 area: missions
 cover: /images/2026-11-missions-embrace.jpg
 cover_alt: Een jonge man met zijn arm om een oudere man met een gebedskapje, onder palmbomen
-excerpt: Vier gelovigen uit onze gemeente gaan naar de onbereikte volken, één van hen deze maand al. Dit is hun verhaal, en waarom juist Italianen goed kunnen gaan.
+excerpt: Vier gelovigen uit onze gemeente gaan naar de onbereikte volken, de eerste in november. Dit is hun verhaal, en waarom juist Italianen goed kunnen gaan.
 ---
 
 Lieve vrienden,
@@ -13,7 +13,7 @@ Jarenlang hebben we gebeden dat onze gemeente niet alleen gebed en giften naar d
 
 ## Vier nieuwe werkers
 
-In de afgelopen twee jaar hebben vier gelovigen uit de Pieno Vangelo-kerk (Volle Evangelie) in Modugno Gods roeping gehoord om te dienen onder onbereikte volken. Een jonge vrouw is deze maand al naar haar werkveld over de grens vertrokken. Een jonge man volgt begin januari, en een echtpaar, iets verder in het leven, vertrekt begin 2027.
+In de afgelopen twee jaar hebben vier gelovigen uit de Pieno Vangelo-kerk (Volle Evangelie) in Modugno Gods roeping gehoord om te dienen onder onbereikte volken. Een jonge vrouw vertrekt in november naar haar werkveld over de grens. Een jonge man volgt begin januari, en een echtpaar, iets verder in het leven, vertrekt begin 2027.
 
 We hebben hen zien groeien in geloof, hun roeping zien toetsen en zich geduldig zien voorbereiden. Het is een voorrecht om gelovigen uit onze eigen gemeente zo te zien rijpen en die stap te zien zetten, en we staan graag achter hun besluit.
 
@@ -31,7 +31,7 @@ Ligt het je na aan het hart dat de onbereikte volken het evangelie horen? Overwe
 
 ## Gebedspunten
 
-- Voor de jonge vrouw die al op het veld is: om kracht, vreugde en goede vriendschappen nu ze aan zoveel veranderingen moet wennen.
+- Voor de jonge vrouw die in november vertrekt: om kracht, vreugde en goede vriendschappen terwijl ze aan de vele veranderingen op het veld went.
 - Voor de jonge man en het echtpaar, terwijl ze hun voorbereiding afronden en afscheid nemen.
 - Dat alle vier de werkers de volledige financiële steun ontvangen die ze nodig hebben.
 - Dat meer Italianen Gods roeping naar de volken horen en gehoor geven.

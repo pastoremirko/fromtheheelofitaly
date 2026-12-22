@@ -4,7 +4,7 @@ date: 2026-10-07
 area: missions
 cover: /images/2026-11-missions-embrace.jpg
 cover_alt: Un giovane abbraccia un uomo anziano con un copricapo da preghiera, sotto le palme
-excerpt: Quattro credenti della nostra chiesa partono verso le nazioni non raggiunte, una di loro proprio questo mese. Ecco la loro storia, e perché gli italiani sono nella posizione giusta per andare.
+excerpt: Quattro credenti della nostra chiesa partono verso le nazioni non raggiunte, la prima a novembre. Ecco la loro storia, e perché gli italiani sono nella posizione giusta per andare.
 ---
 
 Cari amici,
@@ -13,7 +13,7 @@ Per anni abbiamo pregato che la nostra chiesa inviasse alle nazioni non solo pre
 
 ## Quattro nuovi operai
 
-Negli ultimi due anni quattro credenti della Chiesa Pieno Vangelo di Modugno hanno sentito la chiamata di Dio a servire tra i popoli non raggiunti. Una giovane è partita proprio questo mese per il suo campo oltre i nostri confini. Un giovane la seguirà all'inizio di gennaio, e una coppia di sposi, un po' più avanti negli anni, partirà all'inizio del 2027.
+Negli ultimi due anni quattro credenti della Chiesa Pieno Vangelo di Modugno hanno sentito la chiamata di Dio a servire tra i popoli non raggiunti. Una giovane parte a novembre per il suo campo oltre i nostri confini. Un giovane la seguirà all'inizio di gennaio, e una coppia di sposi, un po' più avanti negli anni, partirà all'inizio del 2027.
 
 Li abbiamo visti crescere nella fede, mettere alla prova la loro chiamata e prepararsi con pazienza. È un privilegio vedere credenti della nostra chiesa maturare e fare un passo così, e siamo felici di sostenere la loro decisione.
 
@@ -31,7 +31,7 @@ Se hai a cuore che le nazioni non raggiunte ascoltino il Vangelo, considera di s
 
 ## Come puoi pregare
 
-- Per la giovane già sul campo: per forza, gioia e buone amicizie mentre si adatta ai tanti cambiamenti che sta vivendo.
+- Per la giovane che parte a novembre: per forza, gioia e buone amicizie mentre si adatta ai tanti cambiamenti sul campo.
 - Per il giovane e per la coppia, mentre concludono la preparazione e salutano i loro cari.
 - Perché tutti e quattro ricevano il pieno sostegno economico di cui hanno bisogno.
 - Perché altri italiani ascoltino e rispondano alla chiamata di Dio verso le nazioni.
